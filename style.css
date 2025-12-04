@@ -1,0 +1,29 @@
+body{
+    background-color: aqua;
+    display: flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 10%;
+}
+.profile-container{
+    background-image: url(background.jpg);
+    background-repeat: no-repeat;
+
+}
+.Name{
+    color: black;
+    line-height: 2.5;
+}
+.profile-photo img{
+    height:250px;
+    width:250px;
+    align-items:center;
+    display:flex;
+    justify-content: space-between;
+}
+.info p{
+    align-items:left;
+
+   
+
+}
